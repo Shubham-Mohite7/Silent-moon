@@ -1,4 +1,33 @@
-🌙 **Silent Moon** is an Android application built with **Kotlin**, dedicated to helping users achieve better sleep through intelligent tracking, detailed analysis, and mindful relaxation tools. The app monitors your sleep duration, quality, and patterns, offering **data-driven insights** into your sleep cycles to help you understand your habits and make positive changes. With features like **guided meditation sessions**, **soothing soundscapes**, and **personalized recommendations**, Silent Moon promotes better mental and physical well-being. Leveraging technologies such as **Room Database** or **Firebase** for secure data storage and **custom algorithms** for analyzing sleep trends, the app transforms raw data into **interactive visualizations** and meaningful insights that support a healthier sleep routine. Silent Moon isn’t just a tracker—it’s a companion on your journey toward balance and rest. Contributions are always welcome! Whether you’re adding new features, improving the UI, or enhancing analytics, join us in building a smarter, more peaceful way to sleep. 🌙✨
+# Silent Moon
 
+An Android sleep-wellness application built with **Kotlin** focused on sleep tracking, mindful relaxation tools, and clearer insights into rest routines.
 
-contributer ~ Shubham Mohite
+## Features
+
+- **Sleep tracking & insights** — Monitor sleep duration, quality, and patterns over time
+- **Relaxation tools** — Guided meditation sessions and soothing soundscapes
+- **Personalized recommendations** — Actionable tips to support healthier sleep habits
+- **Clean Android UI** — Designed for simplicity, balance, and ease of use
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Shubham-Mohite7/Silent-moon.git
+   cd Silent-moon
+   ```
+2. Open the project in **Android Studio** and sync Gradle, or build from the command line:
+   ```bash
+   ./gradlew assembleDebug
+   ```
+   *(On Windows, use `.\gradlew.bat`.)*
+
+## Contributing
+
+Contributions are always welcome — whether adding new features, improving the UI, or refining analytics. If you find Silent Moon useful, feel free to star the repo!
+
+Maintained by **Shubham Mohite**.
+
+## License
+
+Licensed under the [MIT License](LICENSE).
